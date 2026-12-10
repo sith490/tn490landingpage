@@ -1,9 +1,10 @@
 {
   "visits": 13,
   "todayVisits": 1,
-  "todayDate": "2026-12-09",
+  "todayDate": "2026-12-10",
   "clicks": {},
   "referrers": {
-    "direct": 13
+    "direct": 12,
+    "l.instagram.com": 1
   }
 }
