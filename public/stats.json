@@ -1,11 +1,12 @@
 {
   "visits": 28,
   "todayVisits": 1,
-  "todayDate": "2026-12-25",
+  "todayDate": "2026-12-26",
   "clicks": {
     "wake the neighbours": 1
   },
   "referrers": {
-    "direct": 28
+    "direct": 27,
+    "l.instagram.com": 1
   }
 }
