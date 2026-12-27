@@ -1,12 +1,11 @@
 {
-  "visits": 27,
-  "todayVisits": 15,
-  "todayDate": "2026-12-12",
+  "visits": 28,
+  "todayVisits": 1,
+  "todayDate": "2026-12-27",
   "clicks": {
-    "wake the neighbours": 1,
-    "ain't stopping": 1
+    "wake the neighbours": 1
   },
   "referrers": {
-    "direct": 27
+    "direct": 28
   }
 }
